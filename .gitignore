@@ -1,0 +1,28 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.editorconfig
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs and temporary output
+*.log
+*.tmp
+tmp/
+out/
+
+# Local environment overrides
+.env
+.env.local
+.venv/
+__pycache__/
+*.py[cod]
+tests/
+
+# GitHub Pages marker
+.nojekyll
