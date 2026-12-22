@@ -283,3 +283,4 @@
 2026-12-21T19:00:00 https://www.caradisiac.com/volkswagen-refait-le-coup-de-la-polo-arlequin-mais-en-version-electrique-et-sans-doute-beaucoup-plus-chere-225671.htm
 2026-12-21T20:40:40 https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html
 2026-12-21T21:30:27 https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html
+2026-12-21T23:30:10 https://www.frandroid.com/culture-tech/intelligence-artificielle/3373605_claude-opus-5-6-et-sonnet-5-6-sont-disponibles-prix-performances-et-limites-des-nouveaux-modeles-danthropic
