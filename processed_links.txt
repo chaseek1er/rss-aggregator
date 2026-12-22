@@ -314,6 +314,7 @@
 2026-12-22T08:50:17 https://www.frandroid.com/services/banque-en-ligne/3373707_sumeria-victime-dune-cyberattaque-les-donnees-personnelles-de-300-clients-ont-ete-derobees
 2026-12-22T08:51:13 https://www.frandroid.com/editoid/3373719_beaucoup-moins-de-gens-cliquent-google-publie-un-article-embarrassant-sur-les-degats-de-lia-puis-le-supprime
 2026-12-22T08:59:24 https://www.frandroid.com/survoltes/voitures-electriques/3373661_comment-le-danemark-a-atteint-98-de-voitures-electriques-neuves-chez-les-particuliers-sans-bonus-a-lachat
+2026-12-22T09:00:00 https://www.caradisiac.com/du-plomb-dans-le-thermique-le-bilan-2026-d-alan-froli-225663.htm
 2026-12-22T09:00:51 https://www.canardpc.com/hardware/dossier-hardware/transformer-la-steam-machine-en-pc-comme-les-autres
 2026-12-22T09:02:00 https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/357783-mazda-le-pari-des-voitures-electriques-made-in-china-commence-a-porter-ses-fruits
 2026-12-22T09:09:16 https://www.bevolt.com/fr-fr/automobile/guides-et-conseils/recharge-voiture-electrique/357684-recharge-rapide-les-abonnements-qui-font-vraiment-economiser-reseau-par-reseau
@@ -321,3 +322,18 @@
 2026-12-22T09:11:14 https://www.frandroid.com/marques/apple/3373713_effet-domino-contre-lapple-watch-le-japon-force-liphone-a-souvrir-aux-montres-concurrentes
 2026-12-22T09:11:56 https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html
 2026-12-22T09:13:01 https://www.numerama.com/sciences/2405979-16e-vol-du-starship-les-photos-impressionantes-du-decollage-de-la-fusee-et-de-la-capture-du-super-heavy-par-spacex.html
+2026-12-22T09:22:19 https://www.frandroid.com/bons-plans/3285981_note-9-10-le-recent-casque-nothing-headphone-1-pro-perd-deja-40-sur-amazon
+2026-12-22T09:26:47 https://www.universfreebox.com/article/603285/doublement-de-la-tva-canal-passe-a-lacte-et-menace-de-couper-les-vivres-au-cinema-francais
+2026-12-22T09:27:48 https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html
+2026-12-22T09:30:50 https://www.frandroid.com/marques/oura/3373831_bague-connectee-cest-quoi-cette-oura-ring-max-qui-vient-dapparaitre-chez-un-regulateur-sud-coreen
+2026-12-22T09:31:08 https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html
+2026-12-22T09:32:30 https://www.frandroid.com/marques/tesla/3373691_numero-1-en-france-et-en-europe-le-tesla-model-y-reprend-la-couronne-a-la-dacia-sandero
+2026-12-22T09:33:50 https://www.frandroid.com/marques/sony/3373725_transformez-votre-ps5-debridee-en-vrai-pc-sous-windows-11-avec-manette-dualsense-et-directx-12
+2026-12-22T09:44:51 https://www.frandroid.com/marques/meta/3373667_avec-muse-network-meta-laisse-votre-agent-ia-negocier-vos-soirees-avec-ceux-de-vos-amis
+2026-12-22T09:45:00 https://www.numerama.com/pop-culture/2405985-un-mois-apres-la-sortie-peu-de-gens-ont-termine-gta-6.html
+2026-12-22T09:45:58 https://www.frandroid.com/bons-plans/3373765_cadeaux-de-noel-de-derniere-minute-ces-produits-tech-en-promo-arrivent-encore-a-temps
+2026-12-22T09:52:47 https://www.frandroid.com/services/3373759_penurie-de-livebox-6-sosh-refourgue-sa-livebox-s-en-douce-et-sattire-la-colere-des-clients
+2026-12-22T09:53:47 https://www.frandroid.com/marques/samsung/3373995_des-smartphones-samsung-galaxy-se-mettent-a-jouer-de-la-musique-tout-seuls-et-personne-ne-sait-pourquoi
+2026-12-22T09:55:00 https://www.numerama.com/pop-culture/2406051-ce-super-heros-culte-devrait-enfin-apparaitre-dans-avengers-secret-war-et-pourrait-etre-un-danger-pour-doom.html
+2026-12-22T10:01:40 https://www.universfreebox.com/article/603287/orange-va-recuperer-plus-de-100-000-tonnes-de-cuivre-de-son-vieux-reseau-adsl-un-tresor-estime-a-plus-dun-milliard-deuros
+2026-12-22T10:06:29 https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents
