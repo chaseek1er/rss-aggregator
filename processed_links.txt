@@ -424,6 +424,7 @@
 2026-12-22T20:05:10 https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html
 2026-12-22T21:44:31 https://www.frandroid.com/produits-android/accessoires-objets-connectes/3375263_motorola-retente-le-coup-du-badge-ia-et-sa-meilleure-idee-sadresse-a-la-personne-en-face-de-vous
 2026-12-22T23:04:16 https://www.minimachines.net/actu/bon-plan-jeu-dungeon-clawler-offert-sur-epic-144313
+2026-12-23T00:00:00 https://xkcd.com/3341
 2026-12-23T05:02:00 https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html
 2026-12-23T05:30:00 https://www.caradisiac.com/attention-aux-oreilles-ce-flat-6-destine-aux-anciennes-porsche-prend-desormais-11000-tr-min-225639.htm
 2026-12-23T06:00:00 https://www.caradisiac.com/il-suffisait-d-acheter-une-porsche-911-turbo-s-dans-les-annees-90-pour-devenir-riche-225501.htm
@@ -519,3 +520,9 @@
 2026-12-23T14:20:02 https://www.frandroid.com/marques/facebook/1424655_comment-debloquer-une-personne-sur-facebook
 2026-12-23T14:20:11 https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia
 2026-12-23T14:27:26 https://www.frandroid.com/bons-plans/3372785_amazon-brade-liphone-18-pro-max-juste-avant-la-fin-de-lannee
+2026-12-23T14:34:18 https://www.frandroid.com/marques/google/3376133_gemini-4-neon-2-en-riposte-a-claude-opus-5-6-avant-noel-pour-linstant-google-ne-dit-rien
+2026-12-23T14:41:20 https://www.frandroid.com/marques/openai/3375935_openai-debranche-en-urgence-des-agents-ia-qui-voulaient-fonctionner-indefiniment
+2026-12-23T14:51:01 https://www.numerama.com/tech/2407371-sur-amazon-liphone-18-pro-max-coute-130-e-moins-cher-une-fois-dans-le-panier.html
+2026-12-23T15:00:00 https://www.numerama.com/pop-culture/2407169-avengers-doomsday-aurait-besoin-de-generer-une-somme-astronomique-pour-etre-rentable.html
+2026-12-23T15:02:00 https://www.bevolt.com/fr-fr/automobile/essais-et-tests/supertests-electrique/357144-supertest-2026-quelles-sont-les-meilleures-electriques-sur-les-bornes-de-recharge
+2026-12-23T15:04:12 https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt
