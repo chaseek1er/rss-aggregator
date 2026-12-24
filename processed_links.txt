@@ -555,3 +555,7 @@
 2026-12-23T19:00:00 https://www.caradisiac.com/on-comprend-pourquoi-le-conducteur-de-cette-voiture-sans-permis-ne-possede-pas-le-permis-225677.htm
 2026-12-23T19:20:05 https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo
 2026-12-24T04:58:39 https://www.numerama.com/vroom/2407779-le-premier-cybercab-livre-a-un-particulier-un-client-choisi-un-contrat-verrouille-et-une-video-virale-planifiee.html
+2026-12-24T05:30:00 https://www.caradisiac.com/cette-etonnante-nissan-est-l-oeuvre-d-etudiants-japonais-225701.htm
+2026-12-24T06:00:00 https://www.caradisiac.com/chambardement-chez-les-marques-chinoises-en-europe-le-nouveau-leader-est-deja-menace-225691.htm
+2026-12-24T06:10:00 https://www.frandroid.com/bons-plans/3376209_130-go-de-5g-a-petit-prix-ce-forfait-pas-cher-est-ideal-pour-le-streaming-et-le-partage-de-connexion
+2026-12-24T06:20:00 https://www.tomshardware.fr/nvidia-app-ce-quune-simple-capture-decran-pourrait-declencher-au-prochain-demarrage-de-votre-pc
