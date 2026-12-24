@@ -587,3 +587,17 @@
 2026-12-24T09:17:42 https://www.frandroid.com/marques/valve/3376717_steamos-3-10-integre-les-pilotes-nvidia-fini-linstallation-separee-pour-jouer-sur-geforce-rtx
 2026-12-24T09:18:59 https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html
 2026-12-24T09:20:35 https://www.minimachines.net/actu/fevm-fnph1-core-ultra-x7-358h-143635
+2026-12-24T09:21:16 https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html
+2026-12-24T09:26:05 https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b
+2026-12-24T09:31:50 https://www.frandroid.com/marques/volvo/3376809_non-les-ecrans-tactiles-ne-seraient-pas-si-dangereux-en-voiture-la-these-a-contre-courant-de-volvo
+2026-12-24T09:37:26 https://www.frandroid.com/bons-plans/3336645_loura-ring-5-perd-130-sur-amazon-la-reference-des-bagues-connectees-devient-enfin-plus-accessible
+2026-12-24T09:39:09 https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html
+2026-12-24T09:43:00 https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html
+2026-12-24T09:43:59 https://www.frandroid.com/produits-android/tv-connectee-produits/400269_3-methodes-pour-afficher-un-enorme-feu-de-cheminee-sur-votre-tv
+2026-12-24T09:44:10 https://www.frandroid.com/marques/apple/3376925_iphone-duo-2-apple-corrigerait-les-deux-gros-defauts-du-premier-modele-mais-avec-une-victime-collaterale
+2026-12-24T09:46:00 https://www.bevolt.com/fr-fr/automobile/actualites/voiture-autonome/358578-tesla-cybercab-miami-premiere-semaine
+2026-12-24T09:55:11 https://linuxfr.org/news/au-coeur-de-l-april-libre-a-vous-du-15-decembre-2026-podcasts-et-references
+2026-12-24T09:59:43 https://www.universfreebox.com/article/603355/tnt-et-radio-sappretent-a-changer-de-mains-tdf-entre-en-negociations-exclusives-pour-la-vente-de-ses-activites-historiques
+2026-12-24T10:00:00 https://www.caradisiac.com/les-pilotes-de-formule-1-se-font-des-cadeaux-horribles-entre-eux-pour-noel-certains-sont-droles-et-mechants-225702.htm
+2026-12-24T10:00:56 https://www.frandroid.com/actualites-generales/3376917_plombe-par-ses-pertes-dazn-negocierait-une-alliance-strategique-avec-disney-pour-assurer-sa-survie
+2026-12-24T10:10:00 https://www.numerama.com/pop-culture/2407859-cest-le-directors-cut-non-disney-na-pas-charcute-avengers-doomsday-selon-les-freres-russo.html
