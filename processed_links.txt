@@ -816,6 +816,7 @@
 2026-12-27T19:07:24 https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie
 2026-12-27T20:28:45 https://www.caradisiac.com/quand-renault-utilisait-l-appellation-gordini-pour-creer-une-berline-de-sport-qui-n-a-jamais-su-qui-elle-etait-reellement-225720.htm
 2026-12-27T20:38:42 https://www.frandroid.com/android/3378163_comment-jouer-a-vos-jeux-pc-sur-android-grace-a-apple
+2026-12-28T00:00:00 https://xkcd.com/3343
 2026-12-28T05:30:00 https://www.caradisiac.com/positif-a-l-ethylotest-il-lance-les-restes-du-reveillon-sur-la-police-225721.htm
 2026-12-28T06:00:00 https://www.caradisiac.com/le-sort-s-acharne-sur-l-alpine-a390-dont-certains-proprietaires-risquent-de-ne-pas-pouvoir-l-utiliser-pendant-longtemps-225711.htm
 2026-12-28T06:12:00 https://www.tomshardware.fr/nvidia-veut-rivaliser-avec-chatgpt-et-claude-en-misant-sur-le-francais-mistral
