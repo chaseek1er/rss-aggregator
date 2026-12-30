@@ -1023,3 +1023,6 @@
 2026-12-29T18:37:05 https://www.frandroid.com/marques/tesla/3379937_poignees-tesla-lenquete-setend-a-37-millions-de-voitures-savez-vous-ouvrir-la-votre-en-cas-de-panne
 2026-12-29T19:00:00 https://www.caradisiac.com/ceci-n-est-pas-le-vrai-prototype-d-une-future-voiture-de-sport-peugeot-mais-certains-en-reveraient-225740.htm
 2026-12-29T20:57:41 https://www.minimachines.net/actu/bon-plan-jeu-the-survivalists-offert-sur-epic-144380
+2026-12-29T21:51:08 https://www.frandroid.com/culture-tech/intelligence-artificielle/3380201_faut-il-rendre-chatgpt-desagreable-pour-avoir-de-meilleures-idees-on-a-lu-letude-toyota-et-fait-le-test
+2026-12-29T22:57:44 https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres
+2026-12-29T22:58:28 https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026
