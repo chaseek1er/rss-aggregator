@@ -1026,6 +1026,7 @@
 2026-12-29T21:51:08 https://www.frandroid.com/culture-tech/intelligence-artificielle/3380201_faut-il-rendre-chatgpt-desagreable-pour-avoir-de-meilleures-idees-on-a-lu-letude-toyota-et-fait-le-test
 2026-12-29T22:57:44 https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres
 2026-12-29T22:58:28 https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026
+2026-12-30T00:00:00 https://xkcd.com/3344
 2026-12-30T05:17:29 https://www.numerama.com/vroom/2409989-pas-dautoroute-ni-de-pluie-ou-de-grand-froid-mkbhd-teste-son-tesla-cybercab-et-pointe-ses-limites.html
 2026-12-30T05:30:00 https://www.caradisiac.com/voiture-abandonnee-que-faire-qui-appeler-et-peut-on-se-l-approprier-225728.htm
 2026-12-30T05:45:00 https://www.tomshardware.fr/panique-generale-chez-google-le-code-de-deux-modeles-de-gemini-4-a-ete-vole
