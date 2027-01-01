@@ -1278,3 +1278,12 @@
 2027-01-01T15:32:00 https://www.numerama.com/sciences/2410433-2026-lannee-ou-des-petits-points-rouges-perdus-au-fond-de-lunivers-ont-fascine-les-astronomes.html
 2027-01-01T16:32:00 https://www.bevolt.com/fr-fr/automobile/guides-et-conseils/guide-voiture-electrique/357693-recharge-publique-ces-frais-caches-qui-alourdissent-la-facture
 2027-01-01T16:37:00 https://www.frandroid.com/bons-plans/3381377_les-gamers-peuvent-commencer-lannee-en-beaute-avec-la-souris-razer-basilisk-v3-x-hyperspeed-a-44
+2027-01-01T16:54:00 https://www.frandroid.com/culture-tech/economie/3382725_canal-augmente-ses-options-jusqua-50-des-ce-1er-janvier-avant-la-hausse-des-abonnements-en-fevrier
+2027-01-01T16:56:26 https://www.frandroid.com/produits-android/maison-connectee/robot-aspirateur/3382751_serveurs-en-panne-chez-dreame-et-ecovacs-voila-ce-quil-reste-de-votre-aspirateur-robot-sans-internet
+2027-01-01T17:00:00 https://www.frandroid.com/marques/jbl/3361691_jai-teste-la-jbl-partybox-130-encore-plus-de-muscle-pour-la-fete
+2027-01-01T17:05:08 https://www.frandroid.com/produits-android/console/3382755_gta-6-sur-pc-a-ete-entierement-recompile-par-un-developpeur-et-on-comprend-mieux-pourquoi-rockstar-prend-son-temps
+2027-01-01T17:13:00 https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html
+2027-01-01T17:30:00 https://www.bevolt.com/fr-fr/automobile/actualites/billets-d-humeur/358675-deux-etoiles-mais-une-couronne-pourquoi-pierre-sacre-la-renault-twingo-en-2026
+2027-01-01T18:10:00 https://www.frandroid.com/survoltes/energie/3382719_gaz-et-electricite-ce-qui-change-vraiment-sur-la-facture-au-1er-janvier-2027
+2027-01-01T18:16:13 https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3382777_jusqua-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les-cartes-graphiques-nvidia-amd-et-intel
+2027-01-01T20:05:00 https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027
