@@ -1230,3 +1230,13 @@
 2026-12-31T17:30:00 https://www.bevolt.com/fr-fr/automobile/actualites/innovation/358549-cette-bmw-electrique-pourrait-lire-votre-agenda-et-partir-se-recharger-seule-pendant-que-vous-dormez
 2026-12-31T18:00:00 https://www.caradisiac.com/thermique-vs-electrique-quel-type-de-vehicules-comporte-le-plus-de-risque-de-bruler-225772.htm
 2026-12-31T18:00:00 https://www.frandroid.com/marques/apple/3382401_pour-liberer-de-lespace-il-menace-son-iphone-de-filmer-en-prores-cest-rigolo-mais-pas-tres-utile
+2027-01-01T00:00:00 https://www.bortzmeyer.org/10025.html
+2027-01-01T05:00:00 https://www.caradisiac.com/malus-zfe-assurance-stationnement-les-nouvelles-regles-qui-entrent-en-vigueur-ce-1er-janvier-2027-225541.htm
+2027-01-01T06:00:00 https://www.caradisiac.com/vous-revez-d-une-porsche-911-ou-d-une-bmw-m2-des-aujourd-hui-en-france-il-faudra-payer-90-000eur-de-taxe-ca-fait-mal-225771.htm
+2027-01-01T06:30:00 https://www.caradisiac.com/voiture-electrique-ce-qui-change-en-2027-de-la-carte-bancaire-a-la-norme-euro-7-225770.htm
+2027-01-01T07:00:00 https://www.caradisiac.com/2027-ne-commence-pas-comme-prevu-pour-les-communicants-de-bmw-la-m3-electrique-est-en-fuite-225773.htm
+2027-01-01T07:00:00 https://www.frandroid.com/editoid/3379935_frandroid-vous-souhaite-une-excellente-annee-2027-il-y-a-un-prompt-pour-ca
+2027-01-01T07:00:00 https://www.numerama.com/pop-culture/2408775-netflix-france-11-films-et-series-a-voir-en-janvier-2027.html
+2027-01-01T07:00:03 https://www.canardpc.com/jeu-video/a-venir-jeu-video/the-lost-wild-resident-evil-veronica-until-dawn-2
+2027-01-01T07:30:00 https://www.bevolt.com/fr-fr/automobile/actualites/billets-d-humeur/358842-pourquoi-florent-attend-des-ameliorations-sur-la-r5-electrique-en-2027
+2027-01-01T08:08:00 https://www.frandroid.com/culture-tech/intelligence-artificielle/3381971_mails-factures-agenda-comment-les-agents-ia-ont-commence-a-nous-remplacer-en-2026
