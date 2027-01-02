@@ -1288,3 +1288,11 @@
 2027-01-01T18:10:00 https://www.frandroid.com/survoltes/energie/3382719_gaz-et-electricite-ce-qui-change-vraiment-sur-la-facture-au-1er-janvier-2027
 2027-01-01T18:16:13 https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3382777_jusqua-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les-cartes-graphiques-nvidia-amd-et-intel
 2027-01-01T20:05:00 https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027
+2027-01-02T05:30:00 https://www.caradisiac.com/il-vole-un-char-de-noel-puis-percute-une-voiture-en-essayant-de-s-enfuir-225778.htm
+2027-01-02T05:53:50 https://www.numerama.com/vroom/2411627-87-092-voitures-electriques-en-decembre-un-record-historique-en-france-porte-par-tesla-et-renault.html
+2027-01-02T06:30:00 https://www.frandroid.com/marques/nvidia/3382771_une-simple-video-tournee-au-smartphone-suffit-desormais-a-nvidia-pour-generer-un-decor-3d-modifiable
+2027-01-02T06:45:00 https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html
+2027-01-02T07:08:05 https://www.bevolt.com/fr-fr/automobile/videos/essais/359692-supertest-video-lucid-air-sapphire-1-251-ch-333-km-h-et-550-km-dautonomie
+2027-01-02T07:32:00 https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/358449-essai-volvo-ex40-restyle
+2027-01-02T08:00:00 https://www.frandroid.com/marques/ecovacs/3365699_test-ecovacs-deebot-x12s-omnicyclone-un-nettoyage-au-rouleau-qui-frole-la-perfection
+2027-01-02T08:10:00 https://www.numerama.com/pop-culture/2305221-ces-superbes-dioramas-de-lage-dor-de-la-ps1-sortent-bientot-et-sont-en-precommande.html
